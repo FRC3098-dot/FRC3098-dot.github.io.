@@ -142,7 +142,7 @@ var config_data = `
         "0": "Not Attempted"
       },
       "defaultValue": "0"
-    }
+    },
     { "name": "Pickup from Neutral Zone",
       "code": "tfd",
       "type": "bool"
