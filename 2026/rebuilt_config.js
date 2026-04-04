@@ -150,7 +150,7 @@ var config_data = `
         "2": "Multiple (5-20)<br>",
         "3": "Many (20-100)<br>",
         "4": "A Lot (100+)<br>",
-        "0": "Not Attempted"
+        "0": "Not Attempted<br>"
       },
       "defaultValue": "0"
     },
