@@ -88,7 +88,7 @@ var config_data = `
         "1": "Few (<5)<br>",
         "2": "Multiple (5-20)<br>",
         "3": "Many (20-100)<br>",
-        "0": "Not Attempted"
+        "0": "Not Attempted<br>"
       },
       "defaultValue": "0"
     },
@@ -109,12 +109,12 @@ var config_data = `
       },
       "defaultValue": "x"
     },
-    { "name": "Pickup from Depot Alliance Zone",
+    { "name": "Pickup from Alliance Zone",
       "code": "afa",
       "type": "bool"
     },
     { "name": "Pickup from Neutral Zone",
-      "code": "aff",
+      "code": "afn",
       "type": "bool"
     },
     { "name": "Shoot a second time with fuel collected during auto",
