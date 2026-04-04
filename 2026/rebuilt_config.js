@@ -81,6 +81,17 @@ var config_data = `
       "min": 0,
       "max": 100
     },
+     { "name": "How many fuel scored?",
+      "code": "afs",
+      "type": "radio",
+      "choices": {
+        "1": "Few (<5)<br>",
+        "2": "Multiple (5-20)<br>",
+        "3": "Many (20-100)<br>",
+        "0": "Not Attempted"
+      },
+      "defaultValue": "0"
+    },
     { "name": "Pass from Neutral Zone",
       "code": "apn",
       "expectedMax": 60,
