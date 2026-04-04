@@ -15,7 +15,7 @@ var config_data = `
     { "name": "Event",
       "code": "e",
       "type": "event",
-      "defaultValue": "2026ilch",
+      "defaultValue": "2026mifen",
       "required": "true"
     },
     { "name": "Match Level",
@@ -98,12 +98,8 @@ var config_data = `
       },
       "defaultValue": "x"
     },
-    { "name": "Pickup from Depot (Floor Box)",
-      "code": "afd",
-      "type": "bool"
-    },
-    { "name": "Pickup from Outpost (Human Player)",
-      "code": "afo",
+    { "name": "Pickup from Depot Alliance Zone",
+      "code": "afa",
       "type": "bool"
     },
     { "name": "Pickup from Neutral Zone",
@@ -135,11 +131,23 @@ var config_data = `
       "min": 0,
       "max": 100
     },
-    { "name": "Pickup from Depot (Floor Box)",
+      { "name": "How many fuel scored?",
+      "code": "tfs",
+      "type": "radio",
+      "choices": {
+        "1": "Few (<5)<br>",
+        "2": "Multiple (5-20)<br>",
+        "3": "Many (20-100)<br>",
+        "4": "A Lot (100+)<br>",
+        "0": "Not Attempted"
+      },
+      "defaultValue": "0"
+    }
+    { "name": "Pickup from Neutral Zone",
       "code": "tfd",
       "type": "bool"
     },
-    { "name": "Pickup from Outpost (Human Player)",
+    { "name": "Pickup from Alliance Zone",
       "code": "tfo",
       "type": "bool"
     },
