@@ -68,6 +68,14 @@ var config_data = `
      { "name": "Autos: Does your Robot hang during auton?",
       "code": "autoh",
       "type": "bool"
+    },
+      { "name": "Pickup from Alliance Zone",
+      "code": "afa",
+      "type": "bool"
+    },
+    { "name": "Pickup from Neutral Zone",
+      "code": "afn",
+      "type": "bool"
     }
   ],
   "auton": [
