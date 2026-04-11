@@ -137,7 +137,7 @@ var config_data = `
       "shape": "circle 5 black red true"
     },
      { "name": "Fuel Scored (% of full robot)<br> [this tells us how acurate their shooter is]",
-      "code": "tfs",
+      "code": "tfsp",
       "type": "number",
       "min": 0,
       "max": 100
