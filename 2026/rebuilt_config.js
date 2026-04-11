@@ -284,6 +284,7 @@ var config_data = `
       "code": "co",
       "type": "text",
       "size": 15,
+      "defaultValue": " ",
       "maxSize": 55
     }
   ]
